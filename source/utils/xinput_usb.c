@@ -48,7 +48,7 @@
  */
 
 #ifdef HW_RVL
-
+#define XINPUT_USB_LOG "usb:/xinput.log"
 #include <gccore.h>
 #include <ogc/usb.h>
 #include <ogc/cache.h>
