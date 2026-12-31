@@ -1019,6 +1019,8 @@ static void run_startup(int idx)
 		}
 		else
 			XI_TALK("port %d: start-up request result %d", port, r);
+		s32 alt = USB_SetAlternativeInterface(p->fd, 0, 0);
+xi_log("port %d: alt interface %d", p->port + 1, alt);
 		p->step = STEP_READY;
 		send_led(idx);
 		break;
