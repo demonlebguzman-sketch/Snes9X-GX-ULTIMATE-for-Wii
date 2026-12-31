@@ -1334,4 +1334,5 @@ const char *XInput_Status(void)
 	return text;
 }
 
+
 #endif /* HW_RVL */
